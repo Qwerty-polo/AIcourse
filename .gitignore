@@ -5,6 +5,8 @@
 *.so
 *.dylib
 
+.idea/
+__pycache__/
 # Test binary, built with `go test -c`
 *.test
 
@@ -25,6 +27,10 @@ go.work.sum
 
 # env file
 .env
+.env.*
+!.env.example
+.venv/
+.pytest_cache/
 
 # Editor/IDE
 # .idea/
